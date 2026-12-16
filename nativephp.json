@@ -1,0 +1,46 @@
+{
+    "namespace": "Watcher",
+    "bridge_functions": [],
+    "events": [
+        "NativePHP\\Watcher\\Events\\PathsChanged"
+    ],
+    "macos": {
+        "sources": [
+            "WatcherStream.swift",
+            "WatcherRegistry.swift",
+            "WatcherFunctions.swift"
+        ],
+        "bridge_functions": [
+            {
+                "name": "Watcher.Watch",
+                "macos": "WatcherFunctions.Watch",
+                "description": "Watch paths under a name, in place of the watch that name had"
+            },
+            {
+                "name": "Watcher.Add",
+                "macos": "WatcherFunctions.Add",
+                "description": "Add paths to a watch"
+            },
+            {
+                "name": "Watcher.Remove",
+                "macos": "WatcherFunctions.Remove",
+                "description": "Take paths off a watch, which stays with none"
+            },
+            {
+                "name": "Watcher.Changed",
+                "macos": "WatcherFunctions.Changed",
+                "description": "Replace the callback and event class a watch keeps for a reload"
+            },
+            {
+                "name": "Watcher.Stop",
+                "macos": "WatcherFunctions.Stop",
+                "description": "Stop the watch with a name"
+            },
+            {
+                "name": "Watcher.All",
+                "macos": "WatcherFunctions.All",
+                "description": "List every watch the app holds"
+            }
+        ]
+    }
+}

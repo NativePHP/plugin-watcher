@@ -1,0 +1,8 @@
+/vendor/
+/.build/
+/composer.lock
+.phpunit.result.cache
+/.swiftpm/
+.phpunit.cache
+/composer.local.json
+/composer.local.lock
