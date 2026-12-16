@@ -1,7 +1,7 @@
 # Desktop's rules, as this plugin's Swift compiles into its shell.
 included:
   - resources/macos
-  - tests/macos
+  - tests/Mac
   - Package.swift
 
 opt_in_rules:
